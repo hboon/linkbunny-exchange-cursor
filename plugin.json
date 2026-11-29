@@ -1,0 +1,16 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "linkbunny-exchange",
+  "version": "1.0.0",
+  "description": "Run contextual nofollow link exchanges for sites you control, one approved action at a time.",
+  "author": {
+    "name": "Hwee-Boon Yar",
+    "email": "hboon@getlinkbunny.com",
+    "url": "https://getlinkbunny.com/about"
+  },
+  "homepage": "https://getlinkbunny.com/cursor",
+  "repository": "https://github.com/hboon/linkbunny-exchange-cursor",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["backlinks", "nofollow", "link exchange", "SEO"]
+}
