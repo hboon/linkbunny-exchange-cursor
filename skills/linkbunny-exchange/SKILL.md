@@ -5,7 +5,7 @@ description: Run contextual nofollow link exchanges through LinkBunny. Use when 
 
 # LinkBunny Exchange
 
-Use the `linkbunny-exchange` MCP server for all LinkBunny actions. It runs locally and uses the owner's LinkBunny sign-in. If the server is not connected or says it is not signed in, ask the owner to run `npx -y @linkbunny/mcp@0.1.11 login` in a terminal on this machine, then reload Cursor. Never ask for a token in chat.
+Use the `linkbunny-exchange` MCP server for all LinkBunny actions. It runs locally and uses the owner's LinkBunny sign-in. If the server is not connected or says it is not signed in, ask the owner to run `npx -y @linkbunny/mcp@0.1.12 login` in a terminal on this machine, then reload Cursor. Never ask for a token in chat.
 
 Start with one `get_status` call. Use the returned profiles and review states to explain what the owner can do next. Present any pending assignment before asking about a new check-in. Use `get_backlinks` for a specific owned profile. Describe those placements as self-reported.
 

@@ -1,13 +1,13 @@
 # LinkBunny Exchange for Cursor
 
-Run contextual nofollow link exchanges for sites you control, from Cursor. The plugin adds the `linkbunny-exchange` Skill and LinkBunny's local MCP server, [`@linkbunny/mcp`](https://www.npmjs.com/package/@linkbunny/mcp/v/0.1.11). Cursor can check your sites' status, help you register a site and work through one link request at a time. The Skill has Cursor ask you to approve each action that changes your account, including every placement before it goes live. Every link placed through LinkBunny uses `rel="nofollow"`.
+Run contextual nofollow link exchanges for sites you control, from Cursor. The plugin adds the `linkbunny-exchange` Skill and LinkBunny's local MCP server, [`@linkbunny/mcp`](https://www.npmjs.com/package/@linkbunny/mcp/v/0.1.12). Cursor can check your sites' status, help you register a site and work through one link request at a time. The Skill has Cursor ask you to approve each action that changes your account, including every placement before it goes live. Every link placed through LinkBunny uses `rel="nofollow"`.
 
 The first exchange is free for one site. Paid plans cover more. [Plans and limits](https://getlinkbunny.com/pricing)
 
 ## What's included
 
 - **Skill:** `linkbunny-exchange` guides Cursor's agent through the exchange workflow and its approvals.
-- **MCP server:** `linkbunny-exchange` starts `npx -y @linkbunny/mcp@0.1.11` on your machine. Its tools are `get_status` and `get_backlinks`, which only read your account, and `create_profile`, `update_profile`, `check_in`, `report_assignment` and `reject_assignment`, which change it. It sends requests only to LinkBunny over HTTPS.
+- **MCP server:** `linkbunny-exchange` starts `npx -y @linkbunny/mcp@0.1.12` on your machine. Its tools are `get_status` and `get_backlinks`, which only read your account, and `create_profile`, `update_profile`, `check_in`, `report_assignment` and `reject_assignment`, which change it. It sends requests only to LinkBunny over HTTPS.
 
 You publish approved placements through your site's normal workflow. Cursor uses the LinkBunny tools to record the outcome.
 
@@ -16,12 +16,12 @@ You publish approved placements through your site's normal workflow. Cursor uses
 You need Node.js 22 or newer with `npx` on Cursor's PATH, and a LinkBunny account. In a terminal on the same machine, as the same user that runs Cursor, run:
 
 ```sh
-npx -y @linkbunny/mcp@0.1.11 login
+npx -y @linkbunny/mcp@0.1.12 login
 ```
 
-Finish signing in in your browser. The sign-in is saved in the macOS login Keychain, or in the Secret Service on Linux. Nothing goes into the plugin or your project. The server won't start until you've signed in. Run `npx -y @linkbunny/mcp@0.1.11 logout` to sign out.
+Finish signing in in your browser. The sign-in is saved in the macOS login Keychain, or in the Secret Service on Linux. Nothing goes into the plugin or your project. The server won't start until you've signed in. Run `npx -y @linkbunny/mcp@0.1.12 logout` to sign out.
 
-On Windows, or without a supported credential store, run `npx -y @linkbunny/mcp@0.1.11 login --insecure-storage` instead. It keeps the keys unencrypted in a private `credentials.json` in your user config directory, so anyone who can read your files can use them.
+On Windows, or without a supported credential store, run `npx -y @linkbunny/mcp@0.1.12 login --insecure-storage` instead. It keeps the keys unencrypted in a private `credentials.json` in your user config directory, so anyone who can read your files can use them.
 
 ## Install locally
 
