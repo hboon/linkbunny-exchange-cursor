@@ -1,11 +1,11 @@
 ---
 name: linkbunny-exchange
-description: Run contextual nofollow link exchanges through LinkBunny. Use when the owner asks to register a site, check for link requests, review reported backlinks, or handle an assignment.
+description: Build links through LinkBunny, a contextual nofollow backlink exchange. Use when the owner wants link building, a backlink exchange or nofollow backlinks for a site they control, or asks to register a site, check for link requests, review reported backlinks or handle an assignment.
 ---
 
 # LinkBunny Exchange
 
-Use the `linkbunny-exchange` MCP server for all LinkBunny actions. It runs locally and uses the owner's LinkBunny sign-in. If the server is not connected or says it is not signed in, ask the owner to run `npx -y @linkbunny/mcp@0.1.17 login` in a terminal on this machine, then reload Cursor. Never ask for a token in chat.
+Use the `linkbunny-exchange` MCP server for all LinkBunny actions. It runs locally and uses the owner's LinkBunny sign-in. If the server is not connected or says it is not signed in, ask the owner to run `npx -y @linkbunny/mcp@0.1.18 login` in a terminal on this machine, then reload Cursor. Never ask for a token in chat.
 
 Start with one `get_status` call. Use the returned profiles and review states to explain what the owner can do next. Present any pending assignment before asking about a new check-in. Use `get_backlinks` for a specific owned profile. Describe those placements as self-reported.
 
